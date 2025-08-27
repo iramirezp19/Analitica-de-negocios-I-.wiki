@@ -1,7 +1,8 @@
-[PRESENTACIÓNES](https://micampus.unal.edu.co/pluginfile.php/3354843/mod_resource/content/1/Intro_ANAL%C3%8DTICA%20DE%20NEGOCIOS_act.pdf)
+PRESENTACIÓNES; [Intro_ANALÍTICA DE NEGOCIOS_act.pdf](https://github.com/user-attachments/files/22010311/Intro_ANALITICA.DE.NEGOCIOS_act.pdf)
 
 
 Analitica descriptiva 
+
 
 * estadistica 
 * visualizacion de datos 
