@@ -20,3 +20,8 @@ hace simulacro de parcial
 
 
 Las entregas las hacen por moodle pero es flexible
+
+Examen Parcial 20%
+Examen Final 20%
+Casos de estudio 40%
+Talleres/tareas 20% 
