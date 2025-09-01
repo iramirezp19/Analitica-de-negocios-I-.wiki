@@ -1,7 +1,7 @@
 # **LIMPIEZA DE DATOS**
 
 
-##1. Importar librerias 
+## 1. Importar librerias 
 Las librerias que vamos a usar pandas, mat, seaborn 
 
 
@@ -12,7 +12,7 @@ import seaborn as sns
 
 
 
-##2. Cargar datos 
+## 2. Cargar datos 
 
 *Vamos a leer los datos*
 *df sera donde quedara toda nuestra info (**data frame**)*
@@ -39,4 +39,6 @@ df.info()
 #asi detectamos cuantos nulos hay 
 #tenemos 98% de los datos ya que el 2% se encuentra nulo 
 df.isnull().sum()
+asi lo puedo encontrar duplicado 
+df.duplicated().sum()
 
