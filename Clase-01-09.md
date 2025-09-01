@@ -43,9 +43,5 @@ Un flujo de procesos (pasos) tuberias (flujo de fluidos)
 7. **Auditoria y exportación**
 
 
- 
-
-
-
-
+***
 
