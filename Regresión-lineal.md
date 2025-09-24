@@ -14,3 +14,6 @@ Relación de variables cuantitativas*
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/a67d0c3d-6ba5-494c-a828-7979b9d7c111" />
 
 
+ Coeficiente de determinación 
+ * r^2 = 0.95 alineados 
+ *     = 0.30 dispersos 
