@@ -6,3 +6,11 @@ Relación de variables cuantitativas*
 
 - (Y) Variable de lo queremos explicar dependiente
 - (X) Independiente, explicativa. predictora; factores que influyen  
+
+
+<img width="480" height="360" alt="image" src="https://github.com/user-attachments/assets/75c08a6e-f0d8-4b6a-a094-ec7505889226" />
+
+
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/a67d0c3d-6ba5-494c-a828-7979b9d7c111" />
+
+
