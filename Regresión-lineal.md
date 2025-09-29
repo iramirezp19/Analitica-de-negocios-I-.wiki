@@ -17,3 +17,40 @@ Relación de variables cuantitativas*
  Coeficiente de determinación 
  * r^2 = 0.95 alineados 
  *     = 0.30 dispersos 
+
+
+
+
+INTERPRETACIÓN DE PROBABILIDAD  EN REALACION AL PRECIO 
+
+excel le llama probabilidad al P-VALUE (MAS ULTILIZADO EN LA ESTADISTICA) 
+Para nosotros el P- value sera el determinate de la calidad dl modelo -- es una significancia estadistica de la variable ews decir que tanto de la variable tiene el modelo  
+
+
+**REGLA DE DECISION** 
+
+ MENOR 0.05 QUIERE DECIR QUE LA VARAIBLE ES SIGNIFICATIVA PARA EL MODELO ESTO NOS VA AYUDAR AL PREDECIR EL MODELO 
+LO IMPORTANTE SON LAS X PARA Y 
+
+
+INTERPRETACION DE INTERVALOS 
+
+intervalos de confianza (inferior; superior) 
+Por cada dolar mis ventas sera o se moveran entre ejem 33% - 25% 
+
+***
+
+PARCIAL 
+
+**r CUADRADO**
+**P VALUE**
+**INTERVALOS**
+**INTERPRETACION DEL MODELO**
+**COEFICENTES**
+**BETA 1 Y BETA 0**
+ 
+
+***
+
+ 
+ 
