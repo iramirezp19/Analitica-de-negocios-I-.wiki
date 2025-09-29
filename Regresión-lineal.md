@@ -52,5 +52,39 @@ PARCIAL
 
 ***
 
- 
- 
+ ## VALIDEZ DE INFERENCIAS DE REGRESION 
+
+- Afirmación de manera estadistica 
+
+* ### **"ANALISIS DE RESUDUOS" O ERRORES** 
+para la validad de las inferencias  debo ver varios supuestos; 
+
+
+DEBEMOS CUMPLIR ESTOS SUPUESTOS 
+
+* los residuos tiene que distrbuirse de manera **normal**
+lo vamos a ver por un histograma 
+
+* Varianza constante - **Homosedastisidad** - Los errores debe tener una variable constante 
+
+Lo vamos a verificar co un diagrama de dispersión 
+
+
+<img width="444" height="323" alt="image" src="https://github.com/user-attachments/assets/0fa417c9-8b12-408d-8a3e-0b3c86a7f2fa" />
+
+
+* Los errores deben ser **independientes**
+
+preguntarse si los registros estan influidos por la variable X observar  
+
+"linealidad" -- "multicololianedida" 
+
+RESIDUOS 
+
+EN LO QUE EQUIVOCA EL MODELO EL ERROR 
+
+
+
+
+interpretación 
+
