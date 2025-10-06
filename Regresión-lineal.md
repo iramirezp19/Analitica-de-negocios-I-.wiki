@@ -67,7 +67,7 @@ lo vamos a ver por un histograma
 
 * Varianza constante - **Homosedastisidad** - Los errores debe tener una variable constante 
 
-Lo vamos a verificar co un diagrama de dispersión 
+Lo vamos a verificar con un diagrama de dispersión 
 
 
 <img width="444" height="323" alt="image" src="https://github.com/user-attachments/assets/0fa417c9-8b12-408d-8a3e-0b3c86a7f2fa" />
@@ -79,10 +79,30 @@ preguntarse si los registros estan influidos por la variable X observar
 
 "linealidad" -- "multicololianedida" 
 
+
+no debe haber multicolinealidad 
+
+
+
+
+
+
+
+
+
+
+
+
 RESIDUOS 
 
 EN LO QUE EQUIVOCA EL MODELO EL ERROR 
 
+
+One hot encoding --- volver una variable dummy 
+volver una variable cuali a cuanti 1 o 0 
+
+
+SUPUESTOS 
 
 
 
