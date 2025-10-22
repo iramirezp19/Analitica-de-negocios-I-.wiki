@@ -58,3 +58,10 @@ MAPE- MEAN ABSOLUTE PERCENTAGE ERROR - promedio de porcentajes de error
 
 - EJERCIO EXCEL 
 
+## PROMEDIO MOVIL PONDERADO  
+
+En los poderados yo le doy los pesos a los datos (la reciente o la más antigua) habitualmente usamos los pesos mas altos para el dato + reciente.
+
+Suavisacion exponencial 
+
+<img width="489" height="165" alt="image" src="https://github.com/user-attachments/assets/eebac826-15ac-4819-8edb-36c9729c612e" />
