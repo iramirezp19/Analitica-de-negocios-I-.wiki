@@ -65,3 +65,12 @@ En los poderados yo le doy los pesos a los datos (la reciente o la más antigua)
 Suavisacion exponencial 
 
 <img width="489" height="165" alt="image" src="https://github.com/user-attachments/assets/eebac826-15ac-4819-8edb-36c9729c612e" />
+
+
+## PRONOSTICOS ESTACIONALES 
+*MODELO ADITIVO 
+*MODELO MULTIPLICATIVO 
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/bf48755f-9503-4f9f-a41f-ea88344e87f1" />
+
+
