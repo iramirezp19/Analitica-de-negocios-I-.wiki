@@ -74,3 +74,7 @@ Suavisacion exponencial
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/bf48755f-9503-4f9f-a41f-ea88344e87f1" />
 
 
+
+los promedio moviles se usan para datos que no prsentes picos muy altos, o que no sean estables 
+
+
