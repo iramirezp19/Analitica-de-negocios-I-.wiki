@@ -48,17 +48,7 @@ cuando esta debajo de uno baja y cuando esta sobre uno aumenta
 
 
 ## Matriz de confusión y metricas 
-<img width="580" height="519" alt="image" src="https://github.com/user-attachments/assets/4b53f0fe-d3d5-43b4-82ca-202c9eb79dc6" />
 
 
-
-
-
-
-
-
-
-
-
-
+<img width="600" height="375" alt="image" src="https://github.com/user-attachments/assets/ddbc8a6d-a26b-4384-854e-bc0cd79707a2" />
 
