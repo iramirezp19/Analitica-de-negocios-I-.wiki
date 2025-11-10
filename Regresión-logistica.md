@@ -31,7 +31,7 @@ es la probabilidade de observar datos reales dado un conjunto de parametros beta
 Interpretacion de betas 
 
 CHURN: Es cuando el cliente cambia de servicio o sustituye el servicio 
-<img width="2880" height="1512" alt="image" src="https://github.com/user-attachments/assets/f3663965-44db-4a52-9b68-e97635da9422" />
+<img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/f3663965-44db-4a52-9b68-e97635da9422" />
 
 
 ***
