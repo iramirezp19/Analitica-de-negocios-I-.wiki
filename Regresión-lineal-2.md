@@ -28,4 +28,16 @@ El olfato del admin
 Que dos cosas se mueven juntas no significa que una cause a la otra. 
 
 La regresión es para deprediccion y descripción 
+
+## INTUICIÓN DE LA FORMULA 
+
+- variable que queremos explicar através de la otra 
  
+## Que significa encontrar esta recta? 
+Encontrar la ecuación 
+
+<img width="327" height="154" alt="image" src="https://github.com/user-attachments/assets/40694d33-00f1-4715-a12e-ccbfa523b395" />
+
+B0= El valor promedio de Y en X es cero 
+B1= Mide el efecto de aumentar una unidad en X el cambio que va a tener Y cuando aumenta una unidad  
+E = el error con eso puedo tambien evaluar si el modelo me funciona o no 
