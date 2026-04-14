@@ -46,3 +46,8 @@ y= 4X + 2
 1. Pregunta 
 2. Entendimiento del negocio 
 3. Fuentes de datos 
+4. Limpieza de datos 
+5. Modelación 
+6. Evaluar 
+7. Despliegue y monitoreo 
+
