@@ -63,3 +63,76 @@ Los errores deben seguir una distribución normal
 ✔ Este supuesto es necesario principalmente para realizar pruebas de hipótesis (t y F). ✔ No es estrictamente necesario para estimar los coeficientes por Mínimos Cuadrados Ordinarios (MCO).
 
 [ Add a custom footer](https://github.com/iramirezp19/Analitica-de-negocios-I-/wiki/_new?wiki%5Bname%5D=_Footer)
+
+
+Evaluación de Eficiencia de un Modelo de Regresión
+Pregunta clave:
+¿Qué tan bueno es mi modelo?
+Para evaluarlo usamos principalmente:
+• Error Cuadrático Medio (MSE)
+• Raíz del Error Cuadrático Medio (RMSE)
+• Coeficiente de Determinación (R2)
+Error Cuadrático Medio (MSE)
+Definición
+Es la métrica estándar que penaliza fuertemente los errores grandes (porque los eleva al cuadrado).
+Es el corazón de la optimización por Mínimos Cuadrados Ordinarios (OLS).
+Fórmula
+
+Donde:
+• = valor real
+• = valor estimado por el modelo
+• = número de observaciones
+Interpretación
+• Mide el promedio de los errores al cuadrado.
+• Siempre es positivo.
+• Penaliza mucho los errores grandes.
+Está en unidades cuadradas de la variable dependiente (ej: si Y está en pesos, el MSE está en
+pesos2).
+•
+Problema: no es tan intuitivo porque está en unidades al cuadrado.
+
+Raíz del Error Cuadrático Medio (RMSE)
+Definición
+Es la raíz cuadrada del MSE.
+Devuelve el error en las mismas unidades originales de la variable dependiente.
+Fórmula
+02/24/2026 - Clase 6
+martes, 24 de febrero de 2026 7:16 a. m.
+
+Analitica de negocios II página 1
+
+Fórmula
+
+o
+
+Interpretación
+• Es más visual e intuitivo.
+• Indica, en promedio, cuánto se equivoca el modelo.
+• Es muy usada en economía y forecasting.
+Ejemplo:
+Si el RMSE = 2, significa que el modelo se equivoca en promedio 2 unidades de Y.
+Entre más pequeño, mejor el modelo.
+Coeficiente de Determinación (R2)
+Definición
+Mide qué porcentaje de la variabilidad total de los datos es explicado por el modelo.
+Compara el modelo estimado contra un modelo básico (que solo usa la media).
+Fórmula
+
+Donde:
+
+• = Suma de Cuadrados de los residuos
+• = Suma de Cuadrados total
+• = media de Y
+Interpretación
+• Toma valores entre 0 y 1 (en modelos simples).
+• Se interpreta como porcentaje.
+Ejemplo:
+• R2 = 0.80 → El modelo explica el 80% de la variabilidad de Y.
+• R2 = 0.30 → El modelo explica el 30%.
+R2 mide cuánto mejora el modelo respecto a simplemente usar la media como predicción.
+Si:
+• R2 = 0 → El modelo no mejora respecto al promedio.
+• R2 = 1 → El modelo explica perfectamente los datos.
+Analitica de negocios II página 2
+
+• R2 = 1 → El modelo explica perfectamente los datos.
