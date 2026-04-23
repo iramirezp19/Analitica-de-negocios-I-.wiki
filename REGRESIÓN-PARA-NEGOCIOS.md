@@ -7,3 +7,5 @@ Evaluamos cada variable de manera lineal entre ellas, como hacer una regresión 
 _si el resultado es cercano a 1 el VIF será muy alto y si el resultado es cercano a 0 será cercano a 1_
 _lo que significa es que entre más cercano a 1 la variable no se puede explicar por la demás_
 _si es mayor a 10 mejor no incluirla_
+
+QUIZ LA SIGUENTE SEMANA 
