@@ -65,14 +65,19 @@ Los errores deben seguir una distribución normal
 [ Add a custom footer](https://github.com/iramirezp19/Analitica-de-negocios-I-/wiki/_new?wiki%5Bname%5D=_Footer)
 
 
-Evaluación de Eficiencia de un Modelo de Regresión
-Pregunta clave:
+## **Evaluación de Eficiencia de un Modelo de Regresión**
+
+* Pregunta clave:
 ¿Qué tan bueno es mi modelo?
-Para evaluarlo usamos principalmente:
+
+* Para evaluarlo usamos principalmente:
+
 • Error Cuadrático Medio (MSE)
 • Raíz del Error Cuadrático Medio (RMSE)
 • Coeficiente de Determinación (R2)
-Error Cuadrático Medio (MSE)
+
+**Error Cuadrático Medio (MSE)**
+
 Definición
 Es la métrica estándar que penaliza fuertemente los errores grandes (porque los eleva al cuadrado).
 Es el corazón de la optimización por Mínimos Cuadrados Ordinarios (OLS).
