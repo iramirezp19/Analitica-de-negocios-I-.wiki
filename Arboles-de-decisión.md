@@ -17,3 +17,10 @@ Son las condiciones que se aplican en cada nodo para dividir los datos.
 
 Nodo ; maximizar la pureza 
 Entropia: h(p1) P1 porcentaje de datos que son x o gatos (funcion de shanon)
+
+
+# EL PROBLEMA O CLASIFICACIÓN 
+
+Según una serie de atributos generamos clasificación, por tanto construimos una herramienta para clasificar, en nuestro caso es un arbol, que recoge en sus hojas individuos que pertenecen a una categoria y nos permite usar preguntas para clasificar. 
+
+
