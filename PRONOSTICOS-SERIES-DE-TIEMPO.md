@@ -1,3 +1,57 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Forecasting 
+Apartir de los datos estimar el comportamiento en el futuro de esos datos.
+
+El forecasting en analítica es el proceso de utilizar datos históricos y técnicas estadísticas o de aprendizaje automático para predecir valores futuros. Se emplea para apoyar la toma de decisiones en negocios, finanzas, logística, ventas y muchas otras áreas.
+
+
+- ¿Para qué sirve?
+
+Algunos ejemplos de aplicación son:
+
+Predecir ventas de los próximos meses.
+Estimar la demanda de productos.
+Pronosticar ingresos o gastos.
+Prever el tráfico de un sitio web.
+Anticipar el consumo de inventario o energía.
+
+Las variables exógenas son factores externos que influyen en la variable que queremos pronosticar, pero que no dependen de ella.
+
+En otras palabras, son variables que ayudan a explicar por qué cambia un resultado, aunque no formen parte de la serie de datos principal.
+
+La tendencia es el comportamiento general de una serie de datos a lo largo del tiempo. Puede ser:
+
+* 📈 Creciente: los valores aumentan.
+* 📉 Decreciente: los valores disminuyen.
+* ➡️ Constante: no hay una dirección clara.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # **PRONOSTICOS SERIES DE TIEMPO**
 
 - Todos los planes parten de un pronostico 
